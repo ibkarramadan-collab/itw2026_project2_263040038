@@ -5,10 +5,28 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Beranda | Angkringan Sabana</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
+
+  <!-- Pita Informasi Atas -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span class="top-highlight">Sabana Open Gengs</span>
+      <span class="top-sep">&bull;</span>
+      <span>Buka setiap hari, 15.00 &ndash; 02.30 WIB</span>
+      <span class="top-sep">&bull;</span>
+      <span>Tunai &amp; QRIS</span>
+      <span class="top-sep">&bull;</span>
+      <span>Es Tawar Gratis</span>
+    </div>
+  </div>
 
   <!-- Header & Navigasi -->
   <header class="site-header">
@@ -27,107 +45,218 @@
           <li><a href="menu.html">Menu</a></li>
           <li><a href="layanan.html">Layanan</a></li>
           <li><a href="galeri.html">Galeri</a></li>
-          <li><a href="kontak.html">Kontak</a></li>
+          <li><a href="kontak.html" class="nav-cta">Pesan</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- Bagian Hero -->
+    <!-- Hero Split Layout -->
     <section class="hero">
-      <div class="container hero-content">
-        <img src="img/logo-sabana.png" alt="Logo Angkringan Sabana" class="hero-logo">
-        <p class="badge">Buka Setiap Hari &bull; 15.00 &ndash; 02.30 WIB</p>
-        <h1>Bukan Sekadar Tempat Makan, Tetapi Tempat Pulang Bagi Cerita yang Belum Selesai</h1>
-        <p class="hero-desc">
-          Nikmati hangatnya minuman, sajian angkringan ramah di kantong, hingga serunya nongkrong bareng dengan Wi-Fi,
-          musik, proyektor, dan PlayStation.
-        </p>
-        <div class="btn-group">
-          <a href="menu.html" class="btn btn-primary">Lihat Daftar Menu</a>
-          <a href="https://wa.me/6282281815475" target="_blank" class="btn btn-outline">Pesan via WhatsApp</a>
+      <div class="container hero-split">
+        <div class="hero-left">
+          <p class="eyebrow">Tempat nongkrong malam &bull; Est. 2022</p>
+          <h1 class="hero-title">Tempat singgah malam, untuk cerita yang belum selesai.</h1>
+          <p class="hero-desc">
+            Sajian sederhana dengan harga ramah di kantong, dari secangkir teh tarik hangat sampai nasi bakar. Buka dari
+            sore hingga dini hari, lengkap dengan Wi-Fi, musik, proyektor, dan PS.
+          </p>
+
+          <div class="btn-group">
+            <a href="menu.html" class="btn btn-wood">Lihat menu</a>
+            <a href="https://wa.me/6282281815475" target="_blank" rel="noopener noreferrer"
+              class="btn btn-outline-dark">Pesan lewat WA</a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="meta-item">
+              <strong>15.00 &ndash; 02.30</strong>
+              <span>Buka setiap hari</span>
+            </div>
+            <div class="meta-item">
+              <strong>Tunai &amp; QRIS</strong>
+              <span>Praktis di tempat</span>
+            </div>
+            <div class="meta-item">
+              <strong>0822-8181-5475</strong>
+              <span>WhatsApp Sabana</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Papan Menu Favorit Bergaya Nota -->
+        <aside class="hero-right">
+          <div class="receipt-card">
+            <span class="stamp-badge">Est. 2022</span>
+            <h2 class="receipt-title">Menu favorit</h2>
+            <p class="receipt-sub">Bisa dipesan panas/hangat atau dingin.</p>
+
+            <table class="receipt-table">
+              <thead>
+                <tr>
+                  <th>Menu</th>
+                  <th class="align-right">Harga</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <span class="r-name">Nasi Bakar</span>
+                    <span class="r-note">Hangat, pas buat makan malam</span>
+                  </td>
+                  <td class="r-price">8K</td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="r-name">Aneka Mie</span>
+                    <span class="r-note">Tambah telur +3K</span>
+                  </td>
+                  <td class="r-price">7K</td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="r-name">Teh Tarik / Chocolatos</span>
+                    <span class="r-note">Coklat, matcha, creamy, kurma</span>
+                  </td>
+                  <td class="r-price">5K</td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="r-name">Kopi Hitam / Susu Jahe</span>
+                    <span class="r-note">Teman ngobrol sampai malam</span>
+                  </td>
+                  <td class="r-price">5K</td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="r-name">Otak-otak Daun Ikan</span>
+                    <span class="r-note">Gorengan &amp; lumpia 1K</span>
+                  </td>
+                  <td class="r-price">2K</td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="r-name">Es Tawar</span>
+                    <span class="r-note">Tersedia dingin</span>
+                  </td>
+                  <td class="r-price r-free">Gratis</td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr>
+                  <td colspan="2">Semua minuman tambah <strong>Es + Susu: +2K</strong></td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Cerita Asimetris -->
+    <section class="section section-paper">
+      <div class="container story-layout">
+        <div class="story-meta">
+          <p class="eyebrow">Cerita singkat</p>
+          <p class="est-display">Est. 2022</p>
+          <p class="story-owner">Dikelola oleh <strong>Gioe Radyanto Pratama</strong></p>
+          <blockquote class="story-quote">
+            &ldquo;Karena sejauh apa pun kita berkelana, selalu ada tempat untuk singgah dan berbagi cerita.&rdquo;
+          </blockquote>
+        </div>
+
+        <div class="story-body">
+          <h2 class="section-heading">Bukan sekadar tempat makan</h2>
+          <p>
+            Berawal dari sebuah langkah kecil di tahun 2022, <strong>Angkringan Sabana</strong> hadir bukan sekadar
+            menjadi tempat singgah untuk menikmati hidangan sederhana, tetapi juga menjadi tempat bertemunya cerita,
+            tawa, dan kebersamaan.
+          </p>
+          <p>
+            Seperti anak-anak berkelana yang selalu punya cerita di setiap perjalanan, Angkringan Sabana ingin menjadi
+            bagian dari perjalanan banyak orang. Di sini, setiap sudut punya kenangan, setiap obrolan punya cerita, dan
+            setiap hidangan menyimpan kehangatan.
+          </p>
+          <p>
+            Di luar jam nongkrong dan secangkir minuman hangat, kebersamaan ini juga berlanjut di lapangan lewat
+            <strong>Sabana FC</strong>&mdash;tim sepak bola yang jadi tempat ngumpul bareng keluarga besar Angkringan
+            Sabana.
+          </p>
+          <div class="story-links">
+            <a href="layanan.html" class="text-link">Lihat fasilitas nongkrong &rarr;</a>
+            <a href="galeri.html" class="text-link">Lihat foto Sabana FC &rarr;</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Ringkasan Info Cepat -->
-    <section class="info-strip">
-      <div class="container grid-auto">
-        <article class="info-box">
-          <h3>Jam Operasional</h3>
-          <p>Setiap Hari, 15.00 &ndash; 02.30 WIB</p>
-        </article>
-        <article class="info-box">
-          <h3>Fasilitas Lengkap</h3>
-          <p>Meja Kursi, Wi-Fi, Musik, Proyektor &amp; PS</p>
-        </article>
-        <article class="info-box">
-          <h3>Metode Pembayaran</h3>
-          <p>Menerima Tunai &amp; QRIS</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- Cerita Singkat -->
-    <section class="section">
-      <div class="container story-box">
-        <h2 class="section-title">Cerita Angkringan Sabana</h2>
-        <p>
-          Berawal dari sebuah langkah kecil di tahun 2022, <strong>Angkringan Sabana</strong> hadir bukan sekadar
-          menjadi tempat singgah untuk menikmati hidangan sederhana, tetapi juga menjadi tempat bertemunya cerita, tawa,
-          dan kebersamaan.
-        </p>
-        <p>
-          Seperti anak-anak berkelana yang selalu punya cerita di setiap perjalanan, Angkringan Sabana ingin menjadi
-          bagian dari perjalanan banyak orang. Di sini, setiap sudut punya kenangan, setiap obrolan punya cerita, dan
-          setiap hidangan menyimpan kehangatan.
-        </p>
-        <p>
-          Dari secangkir minuman hangat hingga nikmatnya sajian angkringan, semuanya menjadi teman dalam perjalanan
-          sederhana yang penuh makna.
-        </p>
-        <blockquote class="story-quote">
-          &ldquo;Angkringan Sabana, berdiri sejak 2022. Bukan sekadar tempat makan, tetapi tempat pulang bagi
-          cerita-cerita yang belum selesai. Karena sejauh apa pun kita berkelana, selalu ada tempat untuk singgah dan
-          berbagi cerita.&rdquo;
-        </blockquote>
-        <p class="owner-note">Dikelola oleh <strong>Gioe Radyanto Pratama</strong></p>
-      </div>
-    </section>
-
-    <!-- Rekomendasi Menu -->
-    <section class="section section-alt">
+    <!-- Blok Kontras Malam (Sorotan Fasilitas) -->
+    <section class="section section-night">
       <div class="container">
-        <h2 class="section-title">Sajian Favorit Pengunjung</h2>
-        <p class="section-subtitle">Harga bersahabat, cocok buat teman ngobrol dari sore sampai dini hari.</p>
+        <div class="night-layout">
+          <div class="night-feature">
+            <p class="eyebrow eyebrow-light">Nongkrong sampai dini hari</p>
+            <h2 class="night-title">Nobar di proyektor, mabar PS, atau sekadar buka laptop.</h2>
+            <p class="night-desc">
+              Bukan cuma duduk lalu pulang. Angkringan Sabana pakai meja dan kursi yang nyaman buat makan bareng, nugas
+              malam, nonton pertandingan lewat proyektor, atau main bareng teman.
+            </p>
+            <div class="btn-group">
+              <a href="galeri.html" class="btn btn-gold">Lihat galeri</a>
+              <a href="kontak.html" class="btn btn-outline-light">Tanya tempat / pesan</a>
+            </div>
+          </div>
 
-        <div class="grid-auto">
-          <article class="card">
-            <h3>Nasi Bakar</h3>
-            <p class="price">Rp8.000</p>
-            <p>Nasi bakar hangat beraroma harum yang pas mengganjal lapar di malam hari.</p>
-          </article>
-          <article class="card">
-            <h3>Aneka Mie</h3>
-            <p class="price">Rp7.000</p>
-            <p>Pilihan mie favorit anak nongkrong. Bisa tambah telur hanya +Rp3.000.</p>
-          </article>
-          <article class="card">
-            <h3>Teh Tarik &amp; Chocolatos</h3>
-            <p class="price">Rp5.000</p>
-            <p>Tersedia panas maupun dingin. Tambah es + susu cukup +Rp2.000.</p>
-          </article>
-          <article class="card">
-            <h3>Gorengan &amp; Otak-otak</h3>
-            <p class="price">Mulai Rp1.000</p>
-            <p>Aneka gorengan, lumpia (Rp1.000), dan otak-otak daun ikan (Rp2.000).</p>
-          </article>
+          <div class="night-list">
+            <div class="facility-row">
+              <span class="row-num">01</span>
+              <div class="row-body">
+                <h3>Meja &amp; Kursi Nyaman</h3>
+                <p>Rapi untuk makan bareng, ngobrol santai, maupun kerja pakai laptop.</p>
+              </div>
+            </div>
+            <div class="facility-row">
+              <span class="row-num">02</span>
+              <div class="row-body">
+                <h3>Koneksi Wi-Fi</h3>
+                <p>Tersedia buat nugas, kerja santai, atau sekadar internetan malam.</p>
+              </div>
+            </div>
+            <div class="facility-row">
+              <span class="row-num">03</span>
+              <div class="row-body">
+                <h3>Alunan Musik</h3>
+                <p>Iringan lagu yang bikin suasana malam terasa hidup dan akrab.</p>
+              </div>
+            </div>
+            <div class="facility-row">
+              <span class="row-num">04</span>
+              <div class="row-body">
+                <h3>Proyektor Nobar</h3>
+                <p>Layar lebar untuk nonton bareng pertandingan atau tayangan seru.</p>
+              </div>
+            </div>
+            <div class="facility-row">
+              <span class="row-num">05</span>
+              <div class="row-body">
+                <h3>PlayStation (PS)</h3>
+                <p>Hiburan tambahan biar nongkrong rombongan makin betah.</p>
+              </div>
+            </div>
+          </div>
         </div>
+      </div>
+    </section>
 
-        <div class="center-action">
-          <a href="menu.html" class="btn btn-primary">Lihat Semua 19 Menu</a>
+    <!-- Ajakan Ringkas -->
+    <section class="section section-linen">
+      <div class="container strip-cta">
+        <div>
+          <h2 class="section-heading">Ada 14 minuman &amp; 5 makanan siap dipesan</h2>
+          <p class="section-lead">Harga mulai Rp1.000, es tawar gratis, bayar bisa Tunai atau QRIS.</p>
         </div>
+        <a href="menu.html" class="btn btn-dark">Buka daftar menu lengkap</a>
       </div>
     </section>
   </main>
@@ -135,7 +264,7 @@
   <!-- Footer -->
   <footer class="site-footer">
     <div class="container footer-grid">
-      <div>
+      <div class="footer-brand">
         <h4>Angkringan Sabana</h4>
         <p>Tempat singgah dan berbagi cerita sejak 2022. Buka setiap hari pukul 15.00 &ndash; 02.30 WIB.</p>
       </div>
@@ -152,7 +281,8 @@
       <div>
         <h4>Kontak</h4>
         <p>Pemilik: Gioe Radyanto Pratama</p>
-        <p>WhatsApp: <a href="https://wa.me/6282281815475" target="_blank">0822-8181-5475</a></p>
+        <p>WhatsApp: <a href="https://wa.me/6282281815475" target="_blank" rel="noopener noreferrer">0822-8181-5475</a>
+        </p>
         <p>Pembayaran: Tunai &amp; QRIS</p>
       </div>
     </div>
@@ -161,8 +291,8 @@
     </div>
   </footer>
 
-  <!-- Tombol WhatsApp Melayang (Fixed + z-index) -->
-  <a href="https://wa.me/6282281815475" target="_blank" class="wa-float">Chat WA</a>
+  <!-- Tombol WhatsApp Melayang -->
+  <a href="https://wa.me/6282281815475" target="_blank" rel="noopener noreferrer" class="wa-float">Chat WA</a>
 
 </body>
 
